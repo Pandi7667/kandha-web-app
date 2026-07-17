@@ -1,5 +1,5 @@
 import React from 'react';
-import team01 from "../../assets/CoreTeam.png";
+import team01 from "../../assets/team_19.png";
 import Link from 'next/link';
 import Image from 'next/image';
 import "../team.css";
@@ -39,9 +39,7 @@ const page = () => {
                     <span></span>
                     <div className='md:w-1/2'>
                         <span className=''>
-                            Kaan is the Senior ABAP Developer & Lead Product Architect at KGT and has over 10 years of experience in SAP development and 
-compliance-focused solution design. He combines strong ABAP expertise with in-depth knowledge of e-invoicing and statutory 
-reporting to deliver efficient, scalable SAP solutions that support complex business and regulatory requirements.
+                            Kaan is the Senior ABAP Developer & Lead Product Architect at KGT and has over 10 years of experience in SAP development and compliance-focused solution design. He combines strong ABAP expertise with in-depth knowledge of e-invoicing and statutory reporting to deliver efficient, scalable SAP solutions that support complex business and regulatory requirements.
                         </span>
                     </div>
                 </div>

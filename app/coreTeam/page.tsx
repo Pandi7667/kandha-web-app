@@ -6,6 +6,20 @@ import team_04 from "../assets/CoreTeam.png";
 import team_05 from "../assets/team_05.png";
 // import team_06 from "../assets/team_06.png";
 import team_07 from "../assets/team_07.png";
+import team_08 from "../assets/team_08.png";
+import team_09 from "../assets/team_09.png";
+import team_10 from "../assets/team_10.png";
+import team_11 from "../assets/team_11.png";
+import team_12 from "../assets/team_12.png";
+import team_13 from "../assets/team_13.png";
+import team_14 from "../assets/team_14.png";
+import team_15 from "../assets/team_15.png";
+import team_16 from "../assets/team_16.png";
+import team_17 from "../assets/team_17.png";
+import team_18 from "../assets/team_18.png";
+import team_19 from "../assets/team_19.png";
+import team_20 from "../assets/team_20.png";
+import team_21 from "../assets/team_21.png";
 import award_bg from "../assets/award_bg.png";
 // import award_01 from "../assets/award_01.png";
 import defaultImage from "../assets/default-avatar.png"
@@ -53,78 +67,96 @@ const Core_team = () => {
             "image": team_07,
             "url": "/coreTeam/sean-profile"
         },
-        {
-            "id":6,
-            "name": "Arthur “Art” Ruiz",
-            "image": defaultImage,
-            "url": "/coreTeam/arthur-ruiz-profile"
-        },
+        // {
+        //     "id":6,
+        //     "name": "Arthur “Art” Ruiz",
+        //     "image": defaultImage,
+        //     "url": "/coreTeam/arthur-ruiz-profile"
+        // },
         {
             "id":7,
             "name": "Cynthia Morgan",
-            "image": defaultImage,
+            "image": team_08,
             "url": "/coreTeam/cynthia-morgan"
         },
         {
             "id":8,
             "name": "Luis Rangel",
-            "image": defaultImage,
+            "image": team_09,
             "url": "/coreTeam/luis-rangel"
         },
         {
             "id":9,
             "name": "Anitha Krishnaraj",
-            "image": defaultImage,
-            "url": ""
+            "image": team_10,
+            "url": "/coreTeam/anitha-krishnaraj"
         },
         {
             "id":10,
             "name": "Melanie Hodgkins",
-            "image": defaultImage,
+            "image": team_11,
             "url": "/coreTeam/melanie-hodgkins"
         },
         {
             "id":11,
             "name": "Genevieve Mukherjee",
-            "image": defaultImage,
+            "image": team_12,
             "url": "/coreTeam/genevieve-mukherjee"
         },
         {
             "id":12,
             "name": "Celia Daniels",
-            "image": defaultImage,
+            "image": team_13,
             "url": "/coreTeam/celia-daniels"
         },
         {
             "id":13,
             "name": "Richard Cornelisse",
-            "image": defaultImage,
+            "image": team_14,
             "url": "/coreTeam/richard-cornelisse"
         },
         {
             "id":14,
             "name": "Lucia Nezvalova",
-            "image": defaultImage,
+            "image": team_15,
             "url": "/coreTeam/lucia-nezvalova"
         },
         {
             "id":15,
             "name": "Derya Gökçeer",
-            "image": defaultImage,
+            "image": team_16,
             "url": "/coreTeam/derya-gökçeer"
         },
         {
             "id":16,
             "name": "Ramesh Muni",
-            "image": defaultImage,
+            "image": team_17,
             "url": "/coreTeam/ramesh-muni"
         },
         {
             "id":17,
             "name": "Kaan Bahşi",
-            "image": defaultImage,
+            "image": team_18,
             "url": "/coreTeam/kaan-bahşi"
         },
+        {
+            "id":18,
+            "name": "Kaan Tabak",
+            "image": team_19,
+            "url": "/coreTeam/kaan-tabak"
+        },
+        {
+            "id":19,
+            "name": "Angela Koekkoek",
+            "image": team_20,
+            "url": "/coreTeam/angela-koekkoek"
+        },
+        {
+            "id":20,
+            "name": "Maja Ciarkowska",
+            "image": team_21,
+            "url": "/coreTeam/maja-ciarkowska"
+        }
     ];
 
     useEffect(() => {
@@ -140,10 +172,10 @@ const Core_team = () => {
         fetchProjects();
     }, []);
 
-    const handleMemberClick = (name: string) => {
-        // Define your click handler logic here
-        console.log(`Clicked on member: ${name}`);
-    };
+    // const handleMemberClick = (name: string) => {
+    //     // Define your click handler logic here
+    //     console.log(`Clicked on member: ${name}`);
+    // };
 
     return (
         <div id="/coreTeam" className="bg-[#e4e3e6] overflow-x-hidden">
@@ -153,7 +185,7 @@ const Core_team = () => {
                 {getProducts.map((member) => (
                     <div key={member.name}>
                         <div className="flex justify-center items-center text-center text-black gap-y-10 border-black rounded-xl relative mb-20">
-                            <Image src={member.image} alt="" className="md:w-auto md:h-auto w-80 h-80" />
+                            <Image src={member.image} alt="" style={{borderRadius:'25px'}} className="md:w-auto md:h-auto w-80 h-80" />
                             <div className="transition ease-in-out delay-150 absolute -bottom-10 transform hover:scale-110 duration-300">
                                 <div className="w-56 h-20 rounded-2xl border-[1.5px] border-[#a87f6e] bg-white flex flex-col justify-left text-left p-4 ">
                                     <span className="sen-bold text-left ml-2">{member.name}</span>

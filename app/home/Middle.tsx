@@ -5,12 +5,17 @@ import icon2 from "../assets/04.png";
 import icon3 from "../assets/03.png";
 import icon4 from "../assets/02.png";
 import icon5 from "../assets/05.png";
+import icon6 from "../assets/07.png";
+import icon7 from "../assets/08.png";
+import icon8 from "../assets/09.png";
 import Image from "next/image";
 import hws_01 from "../assets/hws_01.png";
 import hws_02 from "../assets/hws_02.png";
 import hws_03 from "../assets/hws_03.png";
 import hws_04 from "../assets/hws_04.png";
 import hws_05 from "../assets/hws_05.png";
+import hws_06 from "../assets/Case Study 02.png";
+import hws_07 from "../assets/Case Study 03.png";
 import award_01 from "../assets/award_01.png";
 import award_02 from "../assets/award_02.png";
 import award_03 from "../assets/award_03.png";
@@ -136,22 +141,22 @@ const Middle = () => {
 
 <div className="p-10 md:mt-0 mt-20 mb-10 md:mb-0 md:p-0">
             <div className="md:mt-0 -mt-24 flex justify-center items-center text-center text-black border-[1px] border-[#633c2b] rounded-xl md:p-10 p-1 relative">
-              <span className="hidden md:inline-block sen-bold mt-1 mb-1">
+              <span className="hidden md:inline-block sen-bold mt-1 mb-1 uppercase">
                 SAP Migrations  <br />
                 End-to-end SAP system migration support
               </span>
-              <span className="md:hidden sen-bold mt-9 mb-9">
+              <span className="md:hidden sen-bold mt-9 mb-9 uppercase">
                 SAP Migrations  <br />
                 End-to-end SAP system migration support
               </span>
               <div className="absolute -top-10 left-1/2 transform -translate-x-1/2">
                 <div className="w-20 h-20 rounded-full bg-white flex justify-center items-center">
-                  <Image src={icon5} alt="Icon 1" className="w-16 h-16" />
+                  <Image src={icon6} alt="Icon 1" className="w-16 h-16" />
                 </div>
               </div>
             </div>
           </div>
-<div className="p-10 md:mt-0 mt-20 mb-10 md:mb-0 md:p-0">
+{/* <div className="p-10 md:mt-0 mt-20 mb-10 md:mb-0 md:p-0">
             <div className="md:mt-0 -mt-24 flex justify-center items-center text-center text-black border-[1px] border-[#633c2b] rounded-xl md:p-10 p-1 relative">
               <span className="hidden md:inline-block sen-bold mt-1 mb-1">
                 Carve-Outs  <br />
@@ -167,71 +172,71 @@ const Middle = () => {
                 </div>
               </div>
             </div>
-          </div>
+          </div> */}
           <div className="p-10 md:mt-0 mt-20 mb-10 md:mb-0 md:p-0">
             <div className="md:mt-0 -mt-24 flex justify-center items-center text-center text-black border-[1px] border-[#633c2b] rounded-xl md:p-10 p-1 relative">
-              <span className="hidden md:inline-block sen-bold mt-1 mb-1">
+              <span className="hidden md:inline-block sen-bold mt-1 mb-1 uppercase">
                 Carve-Outs  <br />
-                End-to-end SAP system migration support
+                Seamless separations
               </span>
-              <span className="md:hidden sen-bold mt-9 mb-9">
+              <span className="md:hidden sen-bold mt-9 mb-9 uppercase">
                 Carve-Outs  <br />
                 Seamless separations
               </span>
               <div className="absolute -top-10 left-1/2 transform -translate-x-1/2">
                 <div className="w-20 h-20 rounded-full bg-white flex justify-center items-center">
-                  <Image src={icon5} alt="Icon 1" className="w-16 h-16" />
+                  <Image src={icon7} alt="Icon 1" className="w-16 h-16" />
                 </div>
               </div>
             </div>
           </div>
-<div className="p-10 md:mt-0 mt-20 mb-10 md:mb-0 md:p-0">
+         <div className="p-10 md:mt-0 mt-20 mb-10 md:mb-0 md:p-0">
             <div className="md:mt-0 -mt-24 flex justify-center items-center text-center text-black border-[1px] border-[#633c2b] rounded-xl md:p-10 p-1 relative">
-              <span className="hidden md:inline-block sen-bold mt-1 mb-1">
+              <span className="hidden md:inline-block sen-bold mt-1 mb-1 uppercase">
                 Business Model Transformation  <br />
-                Restructure for growthandagility
+                Restructure for growth and agility
               </span>
-              <span className="md:hidden sen-bold mt-9 mb-9">
+              <span className="md:hidden sen-bold mt-9 mb-9 uppercase">
                 Business Model Transformation  <br />
-                Restructure for growthandagility
+                Restructure for growth and agility
               </span>
               <div className="absolute -top-10 left-1/2 transform -translate-x-1/2">
                 <div className="w-20 h-20 rounded-full bg-white flex justify-center items-center">
-                  <Image src={icon5} alt="Icon 1" className="w-16 h-16" />
+                  <Image src={icon7} alt="Icon 1" className="w-16 h-16" />
                 </div>
               </div>
             </div>
           </div>
           <div className="p-10 md:mt-0 mt-20 mb-10 md:mb-0 md:p-0">
             <div className="md:mt-0 -mt-24 flex justify-center items-center text-center text-black border-[1px] border-[#633c2b] rounded-xl md:p-10 p-1 relative">
-              <span className="hidden md:inline-block sen-bold mt-1 mb-1">
+              <span className="hidden md:inline-block sen-bold mt-1 mb-1 uppercase">
                 SAP Add Ons  <br />
                 SAP add-ons for various tax reporting obligations
               </span>
-              <span className="md:hidden sen-bold mt-9 mb-9">
+              <span className="md:hidden sen-bold mt-9 mb-9 uppercase">
                 SAP Add Ons  <br />
                 SAP add-ons for various tax reporting obligations
               </span>
               <div className="absolute -top-10 left-1/2 transform -translate-x-1/2">
                 <div className="w-20 h-20 rounded-full bg-white flex justify-center items-center">
-                  <Image src={icon5} alt="Icon 1" className="w-16 h-16" />
+                  <Image src={icon8} alt="Icon 1" className="w-16 h-16" />
                 </div>
               </div>
             </div>
           </div>
           <div className="p-10 md:mt-0 mt-20 mb-10 md:mb-0 md:p-0">
             <div className="md:mt-0 -mt-24 flex justify-center items-center text-center text-black border-[1px] border-[#633c2b] rounded-xl md:p-10 p-1 relative">
-              <span className="hidden md:inline-block sen-bold mt-1 mb-1">
+              <span className="hidden md:inline-block sen-bold mt-1 mb-1 uppercase">
                 SAP DRC  <br />
-                DRCimplementations. Migrations, and Maintenance Support
+                DRC implementations. Migrations, and Maintenance Support
               </span>
-              <span className="md:hidden sen-bold mt-9 mb-9">
+              <span className="md:hidden sen-bold mt-9 mb-9 uppercase">
                 SAP DRC  <br />
-                DRCimplementations. Migrations, and Maintenance Support
+                DRC implementations. Migrations, and Maintenance Support
               </span>
               <div className="absolute -top-10 left-1/2 transform -translate-x-1/2">
                 <div className="w-20 h-20 rounded-full bg-white flex justify-center items-center">
-                  <Image src={icon5} alt="Icon 1" className="w-16 h-16" />
+                  <Image src={icon8} alt="Icon 1" className="w-16 h-16" />
                 </div>
               </div>
             </div>
@@ -315,9 +320,9 @@ const Middle = () => {
           </div>
           <div className="pb-20 md:pb-0">
             <div className="flex justify-center items-center text-center text-black border-black rounded-xl relative md:mb-20 ">
-              <Image src={hws_05} alt="" className="md:w-auto md:h-auto w-80 h-80 " />
+              <Image src={hws_06} alt="" className="md:w-auto md:h-auto w-80 h-80 " />
               <div className="transition  ease-in-out delay-150 absolute -bottom-10 transform hover:-translate-y-16 duration-300  ">
-                <div className="w-60 h-20 rounded-2xl border-[1px] border-[#a87f6e] bg-white flex justify-center items-center ">
+                <div className="w-60 h-20 rounded-2xl border-[1px] border-[#a87f6e] bg-white flex justify-center items-center uppercase">
                   <span className="sen-bold ">Tailored Global <br />
                     Tax Solutions </span>
                 </div>
@@ -326,9 +331,9 @@ const Middle = () => {
           </div>
           <div className="pb-20 md:pb-0">
             <div className="flex justify-center items-center text-center text-black border-black rounded-xl relative md:mb-20 ">
-              <Image src={hws_05} alt="" className="md:w-auto md:h-auto w-80 h-80 " />
+              <Image src={hws_07} alt="" className="md:w-auto md:h-auto w-80 h-80 " />
               <div className="transition  ease-in-out delay-150 absolute -bottom-10 transform hover:-translate-y-16 duration-300  ">
-                <div className="w-60 h-20 rounded-2xl border-[1px] border-[#a87f6e] bg-white flex justify-center items-center ">
+                <div className="w-60 h-20 rounded-2xl border-[1px] border-[#a87f6e] bg-white flex justify-center items-center uppercase">
                   <span className="sen-bold ">Industry Leadership  <br />
                     and Expertise</span>
                 </div>

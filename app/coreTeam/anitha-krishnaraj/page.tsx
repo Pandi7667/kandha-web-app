@@ -1,5 +1,5 @@
 import React from 'react';
-import team01 from "../../assets/CoreTeam.png";
+import team01 from "../../assets/team_10.png";
 import Link from 'next/link';
 import Image from 'next/image';
 import "../team.css";
@@ -21,7 +21,7 @@ const page = () => {
                                 Anitha Krishnaraj <br></br>
                             </span>
                             <div className="pl-10">
-                                <a href="https://www.linkedin.com/in/luisrangelpm//" target="_blank" >
+                                <a href="https://www.linkedin.com/in/anitha-krishnaraj-59b5911a/" target="_blank" >
                                     <svg
                                         className='md:w-6 md:h-6 w-8 h-8 cursor-pointer'
                                         xmlns="http://www.w3.org/2000/svg"
@@ -39,15 +39,8 @@ const page = () => {
                     <span></span>
                     <div className='md:w-1/2'>
                         <span className=''>
-                            Luis is a bilingual (English/Spanish) Senior Project Manager and U.S. Army Veteran with extensive experience leading complex IT, 
-operations, and supply chain transformation initiatives across enterprise environments. PMP-certified and holding a Master of 
-Science in Leadership and Management, he specializes in project delivery, enterprise application integrations, ERP 
-implementations, mergers and acquisitions, operational process improvement, and cross-functional business transformation.
-                        </span>
-                        <span>
-                            Luis is known for driving collaboration across technical and business teams, building strong stakeholder relationships, and 
-delivering strategic solutions that align technology, operations, and supply chain objectives with overall business goals while 
-maintaining a strong focus on execution, leadership, and organizational success.
+Anitha is a strategic leader and Operations Specialist with Kandha Consulting, currently serving as a consultant leading the Internal Auditing and Transition space. Known for her collaborative and inclusive leadership style, Anitha excels at uniting cross-functional teams to solve complex operational challenges and deliver seamless organizational transitions.
+With a career spanning key leadership roles—including Global Test Lead and Program Manager for high-stakes M&A integrations—she uses high-caliber leadership and organizational skills to bridge the gap between technical architecture and business strategy. Grounded in a foundational background as a Senior Validation Engineer and a degree in Computer Science and Engineering, Anitha leverages a structured, analytical approach to build consensus, champion operational excellence, and drive sustainable growth.
                         </span>
                     </div>
                 </div>
@@ -63,10 +56,7 @@ maintaining a strong focus on execution, leadership, and organizational success.
                         <path d="M61.44,0A61.51,61.51,0,1,1,18,18,61.25,61.25,0,0,1,61.44,0Zm5,45.27A7.23,7.23,0,1,0,56.14,35.13L35,56.57a7.24,7.24,0,0,0,0,10.15l20.71,21A7.23,7.23,0,1,0,66.06,77.62l-8.73-8.87,24.86-.15a7.24,7.24,0,1,0-.13-14.47l-24.44.14,8.84-9Z" />
                     </svg>
                 </Link>
-
             </div>
-
-
         </div>
     )
 }

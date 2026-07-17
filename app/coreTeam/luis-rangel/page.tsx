@@ -1,5 +1,5 @@
 import React from 'react';
-import team01 from "../../assets/CoreTeam.png";
+import team01 from "../../assets/team_09.png";
 import Link from 'next/link';
 import Image from 'next/image';
 import "../team.css";

@@ -76,7 +76,7 @@ const Case_Studies = () => {
                                 {item.title}
                             </h3>
                             <Link href={item.link} className="text-center">
-                                <button className="mt-4 w-full bg-[#000] text-white py-2 rounded-md hover:bg-[#f39a20] transition">
+                                <button className="mt-4 w-full bg-[#000] text-white py-2 rounded-md hover:bg-[#d6ad6b] transition">
                                     View More
                                 </button>
                             </Link>

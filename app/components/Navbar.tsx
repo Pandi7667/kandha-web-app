@@ -15,7 +15,9 @@ const navLinks = [
         id: 4, name: "Services", route: "/services", subItems: [
             { id: 41, name: "Core Offerings", route: "/coreOfferings" },
             { id: 42, name: "Government Services", route: "/governmentServices" },
-            { id: 43, name: "Tax services and Carveouts", route: "/tax-services-and-carveouts" }
+            { id: 43, name: "Tax services", route: "/tax-services" },
+            { id: 44, name: "Carveouts", route: "/carveouts" }
+
         ]
     },
     { id: 5, name: "Case Studies", route: "/caseStudies" },

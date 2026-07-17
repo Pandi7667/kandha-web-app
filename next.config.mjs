@@ -1,36 +1,36 @@
-/** @type {import('next').NextConfig} */
-const nextConfig = {
-    images: {
-      remotePatterns: [
-        {
-          protocol: "https",
-          hostname: "cdn.sanity.io",
-        },
-      ],
-    },
-    experimental: {
-      taint: true,
-    },
-    // ...other config settings
-  };
+// /** @type {import('next').NextConfig} */
+// const nextConfig = {
+//     images: {
+//       remotePatterns: [
+//         {
+//           protocol: "https",
+//           hostname: "cdn.sanity.io",
+//         },
+//       ],
+//     },
+//     experimental: {
+//       taint: true,
+//     },
+//     // ...other config settings
+//   };
   
-  export default nextConfig;
+//   export default nextConfig;
 
 
 // /** @type {import('next').NextConfig} */
 
-// const nextConfig = {
-//   output: "export",
+const nextConfig = {
+  output: "export",
 
-//   trailingSlash: true,
+  trailingSlash: true,
 
-//   basePath: "/production/kandha-web",
+  basePath: "/production/kandha-web",
 
-//   assetPrefix: "/production/kandha-web",
+  assetPrefix: "/production/kandha-web",
 
-//   images: {
-//     unoptimized: true,
-//   },
-// };
+  images: {
+    unoptimized: true,
+  },
+};
 
-// export default nextConfig;
+export default nextConfig;

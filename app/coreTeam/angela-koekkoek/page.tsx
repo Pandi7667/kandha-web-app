@@ -39,10 +39,7 @@ const page = () => {
                     <span></span>
                     <div className='md:w-1/2'>
                         <span className=''>
-                            Angela is an Indirect Tax and Tax Function Effectiveness Specialist with over 20 years of experience in direct and
-                            indirect taxation within Big 4 and corporate environments, including roles as Global Indirect Tax Lead. She
-                            specializes in indirect tax governance, VAT control frameworks, and translating regulatory, business model, and
-                            M&A changes into SAP tax design.
+                            Angela is an Indirect Tax and Tax Function Effectiveness Specialist with over 20 years of experience in direct and indirect taxation within Big 4 and corporate environments, including roles as Global Indirect Tax Lead. She specializes in indirect tax governance, VAT control frameworks, and translating regulatory, business model, and M&A changes into SAP tax design. 
                         </span>
                     </div>
                 </div>

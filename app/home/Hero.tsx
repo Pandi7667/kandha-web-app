@@ -2,11 +2,45 @@
 import Image from "next/image";
 import home_background from "../assets/home-page-banner.png";
 import "./Hero.css";
+import { useEffect, useState } from "react";
 // import { useMediaQuery } from "@react-hook/media-query";
 // import { Lilita_One } from "next/font/google";
 
 const Hero = () => {
   // const isMobile = useMediaQuery(`(max-width:768px)`)
+  // const [position, setPosition] = useState(window.innerWidth);
+  const [position, setPosition] = useState(0);
+  const message =
+    "📢 The CEOs, Vidhyu Rao and Richard H. Cornelisse, are excited to announce a new partnership between Kandha Consulting and KGT Global Tax Applications. Together, our companies will provide comprehensive solutions in complex environments for you.";
+
+  // useEffect(() => {
+  //   const interval = setInterval(() => {
+  //     setPosition((prev) => {
+  //       if (prev < -1200) {
+  //         return window.innerWidth;
+  //       }
+  //       return prev - 2; // speed
+  //     });
+  //   }, 20);
+
+  //   return () => clearInterval(interval);
+  // }, []);
+
+  useEffect(() => {
+    setPosition(window.innerWidth);
+
+    const interval = setInterval(() => {
+      setPosition((prev) => {
+        if (prev < -1200) {
+          return window.innerWidth;
+        }
+        return prev - 2;
+      });
+    }, 20);
+
+    return () => clearInterval(interval);
+  }, []);
+
   return (
     <header id="home" className="-mt-2 relative overflow-hidden">
       {/* Mobile view */}
@@ -45,9 +79,20 @@ const Hero = () => {
       md:mb-24 mb-6">
         <div className="flex flex-col text-justify justify-center text-black flex-1 
         max-md:order-2 max-md:text-center">
+          <div className="marquee-container pt-3">
+            <div
+              className="marquee-text"
+              style={{
+                transform: `translateX(${position}px)`,
+              }}
+            >
+              {message}
+            </div>
+          </div>
           <h2 className="font-semibold md:text-4xl text-2xl mb-2 md:mt-14 mt-6">
             People. Change. Development.
           </h2>
+
           <span className="avenir-lt text-md md:w-1/2 mb-5 md:mt-8 mt-4">
             Kandha&apos;s only objective is to help people and organizations successfully adapt to change - whatever the change entails.
           </span>
@@ -60,10 +105,43 @@ const Hero = () => {
         </div>
       </div>
 
+      <div className="announcement-bar">
+        {/* <div className="announcement-title">
+              📢 Latest News
+            </div> */}
+
+        <div className="announcement-wrapper">
+          <div
+            className="announcement-text"
+            style={{
+              transform: `translateX(${position}px)`,
+            }}
+          >
+            The CEOs, <strong>Vidhyu Rao</strong> and
+            <strong> Richard H. Cornelisse</strong> are excited to announce a new
+            partnership between Kandha Consulting and KGT Global Tax Applications.
+            Together, our companies will provide comprehensive solutions in
+            complex environments for you.
+            {/* {message} */}
+          </div>
+        </div>
+      </div>
+
       <div className="relative flex justify-col max-w-[1400px] mx-auto items-center h-full w-[82%] max-md:flex-col 
       md:mb-24 mb-6">
+
         <div className="flex flex-col text-justify justify-center text-black flex-1 
         max-md:order-2 max-md:text-center">
+          {/* <div className="marquee-container pt-5">
+            <div className="marquee-text"
+              style={{
+                transform: `translateX(${position}px)`,
+              }}
+            >
+              {message}
+            </div>
+          </div> */}
+
           <h2 className="font-semibold md:text-4xl text-xl mb-2 md:mt-14 mt-6 whitespace-nowrap">
             People. Change. Development.
           </h2>
